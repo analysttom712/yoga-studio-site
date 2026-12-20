@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="See monthly workshops at Riverbend Yoga Studio and request a spot or more information.">
+  <title>Events | Riverbend Yoga Studio</title>
+</head>
+<body>
+  <header>
+    <a href="index.html"><img src="images/yoga-logo_c.png" alt="Riverbend Yoga Studio home" width="150"></a>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="events.html" aria-current="page">Events</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Workshops and Events</h1>
+
+    <section>
+      <h2>Monthly Workshops</h2>
+      <figure>
+        <img src="images/yoga-workshop_c.png" alt="Smiling students of different ages and body types sitting cross-legged on mats while an instructor leads a group meditation">
+        <figcaption>Our Yoga Basics workshop gives beginners a relaxed, small-group introduction to breathing, posture, and props.</figcaption>
+      </figure>
+
+      <h3>Yoga Basics for Beginners</h3>
+      <p>First Saturday of each month, 10:00 a.m. to 12:00 p.m. Learn the foundations of yoga in a relaxed, no-pressure setting.</p>
+
+      <h3>Chair Yoga for Healthy Aging</h3>
+      <p>Second Wednesday of each month, 11:00 a.m. to 12:00 p.m. Seated and standing poses to support balance, mobility, and ease.</p>
+
+      <h3>Stress Relief After Work</h3>
+      <p>Third Thursday of each month, 6:30 p.m. to 8:00 p.m. Breathing, gentle movement, and rest designed for busy professionals.</p>
+
+      <h3>Restorative Sound and Stillness</h3>
+      <p>Last Sunday of each month, 4:00 p.m. to 5:30 p.m. Deep relaxation with supported poses and calming sound.</p>
+    </section>
+
+    <section>
+      <h2>Request a Spot</h2>
+      <p>Interested in a class or workshop? Fill out the form below and we will reach out with details. Fields marked with * are required.</p>
+
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Your Information</legend>
+
+          <p>
+            <label for="name">Full name *</label>
+            <input type="text" id="name" name="name" autocomplete="name" required minlength="2" maxlength="60">
+          </p>
+
+          <p>
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+          </p>
+
+          <p>
+            <label for="phone">Phone (optional, format 555-555-5555)</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" title="Use the format 555-555-5555">
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your Interest</legend>
+
+          <p>
+            <label for="interest">Class or event *</label>
+            <select id="interest" name="interest" required>
+              <option value="">Choose one</option>
+              <option value="gentle">Gentle class</option>
+              <option value="vinyasa">Vinyasa class</option>
+              <option value="restorative">Restorative class</option>
+              <option value="private">Private session</option>
+              <option value="basics-workshop">Yoga Basics for Beginners workshop</option>
+              <option value="chair-workshop">Chair Yoga for Healthy Aging workshop</option>
+              <option value="stress-workshop">Stress Relief After Work workshop</option>
+              <option value="sound-workshop">Restorative Sound and Stillness workshop</option>
+            </select>
+          </p>
+
+          <fieldset>
+            <legend>Experience level *</legend>
+            <p>
+              <input type="radio" id="level-new" name="experience" value="new" required>
+              <label for="level-new">Brand new to yoga</label>
+            </p>
+            <p>
+              <input type="radio" id="level-some" name="experience" value="some">
+              <label for="level-some">Some experience</label>
+            </p>
+            <p>
+              <input type="radio" id="level-regular" name="experience" value="regular">
+              <label for="level-regular">Practice regularly</label>
+            </p>
+          </fieldset>
+        </fieldset>
+
+        <fieldset>
+          <legend>Preferred contact method *</legend>
+          <p>
+            <input type="radio" id="contact-email" name="contact-method" value="email" required>
+            <label for="contact-email">Email</label>
+          </p>
+          <p>
+            <input type="radio" id="contact-phone" name="contact-method" value="phone">
+            <label for="contact-phone">Phone call</label>
+          </p>
+          <p>
+            <input type="radio" id="contact-text" name="contact-method" value="text">
+            <label for="contact-text">Text message</label>
+          </p>
+        </fieldset>
+
+        <p>
+          <label for="message">Message (questions, accommodations, or goals)</label><br>
+          <textarea id="message" name="message" rows="5" cols="40" maxlength="500"></textarea>
+        </p>
+
+        <p>
+          <button type="submit">Request Information</button>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Riverbend Yoga Studio. All rights reserved.</p>
+    <p>123 River Road, Anytown, USA</p>
+  </footer>
+</body>
+</html>
