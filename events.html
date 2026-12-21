@@ -50,7 +50,7 @@
       <h2>Request a Spot</h2>
       <p>Interested in a class or workshop? Fill out the form below and we will reach out with details. Fields marked with * are required.</p>
 
-      <form action="#" method="post">
+      <form id="request-form" action="#" method="post">
         <fieldset>
           <legend>Your Information</legend>
 
@@ -129,6 +129,7 @@
         <p>
           <button type="submit">Request Information</button>
         </p>
+        <p id="form-status" class="form-status" role="status" tabindex="-1" hidden></p>
       </form>
     </section>
   </main>
@@ -137,5 +138,6 @@
     <p>&copy; 2026 Riverbend Yoga Studio. All rights reserved.</p>
     <p>123 River Road, Anytown, USA</p>
   </footer>
+<script src="js/form.js"></script>
 </body>
 </html>

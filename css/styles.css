@@ -307,3 +307,58 @@ footer p {
     padding: 1.5rem 2rem;
   }
 }
+
+/* ==========================================================
+   Interactive features (JavaScript)
+   ========================================================== */
+
+/* ---------- Schedule filter buttons (Home page) ---------- */
+.schedule-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.filter-button {
+  color: #6B3E26;
+  background-color: #FFFFFF;
+  border: 2px solid #6B3E26;
+  padding: 0.5rem 1.2rem;        /* large tap targets */
+}
+
+.filter-button[aria-pressed="true"] {
+  color: #FFFFFF;
+  background-color: #6B3E26;
+}
+
+.schedule-summary {
+  font-weight: 600;
+}
+
+/* ---------- Form validation messages (Events page) ---------- */
+.field-error {
+  display: block;
+  margin-top: 0.3rem;
+  font-weight: 700;
+  color: #6B3E26;
+}
+
+.field-error:not(:empty)::before {
+  content: "\26A0  ";            /* warning sign, so errors don't rely on color */
+}
+
+input[aria-invalid="true"],
+select[aria-invalid="true"],
+textarea[aria-invalid="true"] {
+  border-color: #D88C5A;
+  border-width: 3px;
+  background-color: #FFF8F0;
+}
+
+.form-status {
+  padding: 1rem;
+  border-left: 6px solid #D88C5A;
+  background-color: #FFF8F0;
+  font-weight: 700;
+}
